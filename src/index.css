@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 240 80% 50%;
+    --accent: 190 80% 50%;
+    --bg: 220 20% 98%;
+    --surface: 0 0% 100%;
+    --muted: 220 20% 85%;
+    --border: 220 20% 85%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-bg text-gray-900 font-sans;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-screen-xl mx-auto px-6;
+  }
+
+  .grid-layout {
+    @apply grid grid-cols-12 gap-6;
+  }
+}
